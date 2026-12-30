@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Godwin Website</title>
+<meta name="description" content="Describe your business in one sentence.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{--dark:#0f2a3f;--accent:#d97706;--light:#f6f7f9;--text:#334155}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:Manrope,Arial,sans-serif;color:var(--text);line-height:1.65}
+  h1,h2,h3{color:var(--dark);line-height:1.2}
+  .wrap{max-width:1100px;margin:auto;padding:0 20px}
+  header{position:sticky;top:0;background:#fff;box-shadow:0 1px 8px #0001;z-index:10}
+  nav{display:flex;justify-content:space-between;align-items:center;min-height:68px;flex-wrap:wrap}
+  .logo{font-weight:800;font-size:1.3rem;color:var(--dark);text-decoration:none}
+  .logo span{color:var(--accent)}
+  #menu{list-style:none;display:flex;gap:28px}
+  #menu a{text-decoration:none;color:var(--dark);font-weight:600}
+  #toggle{display:none;background:none;border:0;font-size:1.7rem;color:var(--dark)}
+  .btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 26px;border-radius:8px;text-decoration:none;font-weight:600;border:0;font:inherit;cursor:pointer}
+  .btn.outline{background:transparent;border:2px solid #fff}
+  .hero{background:linear-gradient(135deg,#0f2a3f,#1d4e6f);padding:100px 0;color:#fff}
+  .hero h1{color:#fff;font-size:clamp(2.1rem,6vw,3.6rem);max-width:720px}
+  .hero p{max-width:560px;margin:18px 0 30px;font-size:1.1rem}
+  .hero .btn{margin:0 10px 10px 0}
+  section{padding:75px 0}
+  section h2{font-size:2rem;margin-bottom:10px;text-align:center}
+  .sub{text-align:center;margin-bottom:40px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .card{background:#fff;padding:30px;border-radius:12px;box-shadow:0 6px 24px #0f2a3f14;border-top:4px solid var(--accent)}
+  .card h3{margin-bottom:8px}
+  .alt{background:var(--light)}
+  .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;align-items:center}
+  .about h2{text-align:left}
+  .about ul{list-style:none;background:var(--dark);color:#fff;padding:30px;border-radius:12px}
+  .about li{padding:10px 0}
+  .about li::before{content:"✓ ";color:var(--accent);font-weight:800}
+  form{max-width:560px;margin:auto;display:grid;gap:14px}
+  input,textarea{width:100%;padding:14px;border:1px solid #cbd5e1;border-radius:8px;font:inherit}
+  footer{background:var(--dark);color:#cbd5e1;text-align:center;padding:30px 20px}
+  @media(max-width:720px){
+    #toggle{display:block}
+    #menu{display:none;width:100%;flex-direction:column;gap:14px;padding-bottom:18px}
+    #menu.open{display:flex}
+    .hero{padding:70px 0}
+  }
+  .faq{max-width:720px}
+  details{border:1px solid #cbd5e1;border-radius:8px;padding:14px 18px;margin-top:12px}
+  summary{cursor:pointer;font-weight:600}
+  .float{position:fixed;right:18px;bottom:18px;background:#15803d;color:#fff;padding:12px 18px;border-radius:30px;text-decoration:none;font-weight:600}
+  body.dark{background:#0b1520;color:#cbd5e1}
+  body.dark header,body.dark .card{background:#132536}
+  body.dark .alt{background:#0f1d2b}
+  body.dark h2,body.dark h3,body.dark .logo,body.dark #menu a,body.dark #toggle{color:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="#" class="logo">Godwin<span>Website</span></a>
+    <button id="toggle" aria-label="Open menu">☰</button>
+    <ul id="menu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="auth.html">Login / Sign up</a></li>
+      <li><a href="#" id="theme">🌙 Dark mode</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Reliable solutions that help your business grow</h1>
+    <p>Tell visitors what you do, who you help, and why they should choose you.</p>
+    <a href="#contact" class="btn">Get a free quote</a>
+    <a href="#services" class="btn outline">Our services</a>
+  </div>
+</div>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <h2>Our Services</h2>
+    <p class="sub">What we can do for you</p>
+    <div class="grid">
+      <div class="card"><h3>Service One</h3><p>Briefly explain this service and the problem it solves.</p></div>
+      <div class="card"><h3>Service Two</h3><p>Briefly explain this service and the problem it solves.</p></div>
+      <div class="card"><h3>Service Three</h3><p>Briefly explain this service and the problem it solves.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About Us</h2>
+      <p>Share your story: when you started, what you believe in, and how you serve your customers.</p>
+    </div>
+    <ul>
+      <li>Quality work</li>
+      <li>Fair, clear pricing</li>
+      <li>Fast response</li>
+      <li>Friendly support</li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq">
+    <h2>Frequently Asked Questions</h2>
+    <details><summary>How do I get a quote?</summary><p>Send us a message using the contact form.</p></details>
+    <details><summary>How long does a project take?</summary><p>Add your usual delivery time here.</p></details>
+    <details><summary>How do I pay?</summary><p>List your payment options here.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <h2>Contact Us</h2>
+    <p class="sub">Send us a message on WhatsApp</p>
+    <form id="form">
+      <input id="name" placeholder="Your name" required>
+      <textarea id="message" rows="5" placeholder="How can we help?" required></textarea>
+      <button class="btn" type="submit">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> Godwin Website. All rights reserved.</p>
+  <p>Email: hello@example.com</p>
+</footer>
+<a class="float" id="chat" href="#">💬 Chat</a>
+
+<script>
+  // Your WhatsApp number: country code first, no + or leading 0 (e.g. 234XXXXXXXXXX)
+  const WHATSAPP = "234XXXXXXXXXX";
+
+  const menu = document.getElementById("menu");
+  document.getElementById("toggle").onclick = () => menu.classList.toggle("open");
+  menu.onclick = () => menu.classList.remove("open");
+
+  document.getElementById("form").onsubmit = e => {
+    e.preventDefault();
+    const text = `Hello, I'm ${document.getElementById("name").value}. ${document.getElementById("message").value}`;
+    window.location.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+  };
+
+  document.getElementById("chat").href = `https://wa.me/${WHATSAPP}`;
+  const theme = document.getElementById("theme");
+  theme.onclick = e => { e.preventDefault(); document.body.classList.toggle("dark"); };
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
